@@ -28,11 +28,11 @@ I'm a Web Developer, helping others become one too.
 
 ### Latest Posts
 <!-- BLOG-POST-LIST:START -->
-- [JavaScript Promises Explained: then, async/await and Promise.all](https://markodenic.com/javascript-promises/)
-- [CSS Variables: How to Use Custom Properties](https://markodenic.com/css-variables/)
-- [What Is YAML? The .yml File Format Explained](https://markodenic.com/what-is-yaml/)
-- [HTML Symbols and Entities: Bullet, Arrow, Check Mark](https://markodenic.com/html-symbols/)
-- [How to Center a Div in CSS &lpar;Horizontally and Vertically&rpar;](https://markodenic.com/center-a-div/)
+- [How to Rename a Git Branch &lpar;Local and Remote&rpar;](https://markodenic.com/git-rename-branch/)
+- [JavaScript flat&lpar;&rpar; and flatMap&lpar;&rpar;: Flatten Arrays](https://markodenic.com/javascript-flat-flatmap/)
+- [Comments in JSON: Can You Add Them? &lpar;Workarounds&rpar;](https://markodenic.com/comments-in-json/)
+- [SVG for Web Developers: viewBox, Paths and Inline SVG](https://markodenic.com/svg-tutorial/)
+- [HTML Cheat Sheet: Every Element You Need, by Purpose](https://markodenic.com/html-cheat-sheet/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Latest HTML snippets
