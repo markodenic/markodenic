@@ -28,11 +28,11 @@ I'm a Web Developer, helping others become one too.
 
 ### Latest Posts
 <!-- BLOG-POST-LIST:START -->
-- [How to Rename a Git Branch &lpar;Local and Remote&rpar;](https://markodenic.com/git-rename-branch/)
-- [JavaScript flat&lpar;&rpar; and flatMap&lpar;&rpar;: Flatten Arrays](https://markodenic.com/javascript-flat-flatmap/)
-- [Comments in JSON: Can You Add Them? &lpar;Workarounds&rpar;](https://markodenic.com/comments-in-json/)
-- [SVG for Web Developers: viewBox, Paths and Inline SVG](https://markodenic.com/svg-tutorial/)
-- [HTML Cheat Sheet: Every Element You Need, by Purpose](https://markodenic.com/html-cheat-sheet/)
+- [Markdown Cheat Sheet: Links, Images, Tables and More](https://markodenic.com/markdown-cheat-sheet/)
+- [Currying in JavaScript: What It Is and When to Use It](https://markodenic.com/javascript-currying/)
+- [How to Change Font Size and Text Color in HTML](https://markodenic.com/html-font-size-color/)
+- [Fix “Exiting Because of Unfinished Merge” in Git](https://markodenic.com/git-unfinished-merge/)
+- [403 Forbidden: What It Means and How to Fix It](https://markodenic.com/403-forbidden/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Latest HTML snippets
