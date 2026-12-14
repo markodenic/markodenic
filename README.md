@@ -63,11 +63,11 @@ I'm a Web Developer, helping others become one too.
 
 ### Latest newsletter issues
 <!-- NEWSLETTER-ISSUES-LIST:START -->
+- [Let users paste screenshots into your AI chat](https://markodenic.tech/let-users-paste-screenshots-into-your-ai-chat/)
 - [Make a thumbnail fly into the next page with zero JavaScript](https://markodenic.tech/make-a-thumbnail-fly-into-the-next-page-with-zero-javascript/)
 - [AI answers link to the exact sentence. Your site can too](https://markodenic.tech/ai-answers-link-to-the-exact-sentence-your-site-can-too/)
 - [Style the native select in 4 lines of CSS](https://markodenic.tech/style-the-native-select-in-4-lines-of-css/)
 - [Show users exactly what the AI changed before they accept it](https://markodenic.tech/show-users-exactly-what-the-ai-changed-before-they-accept-it/)
-- [Make your stats count up with zero JavaScript](https://markodenic.tech/make-your-stats-count-up-with-zero-javascript/)
 <!-- NEWSLETTER-ISSUES-LIST:END -->
 
 ### Latest Videos on YouTube
