@@ -28,11 +28,11 @@ I'm a Web Developer, helping others become one too.
 
 ### Latest Posts
 <!-- BLOG-POST-LIST:START -->
-- [Markdown Cheat Sheet: Links, Images, Tables and More](https://markodenic.com/markdown-cheat-sheet/)
-- [Currying in JavaScript: What It Is and When to Use It](https://markodenic.com/javascript-currying/)
-- [How to Change Font Size and Text Color in HTML](https://markodenic.com/html-font-size-color/)
-- [Fix “Exiting Because of Unfinished Merge” in Git](https://markodenic.com/git-unfinished-merge/)
-- [403 Forbidden: What It Means and How to Fix It](https://markodenic.com/403-forbidden/)
+- [How to Style Checkboxes and Radio Buttons with CSS](https://markodenic.com/css-checkbox-radio/)
+- [How to Build an MCP Server in TypeScript: Tools, Transports, and Auth](https://markodenic.com/how-to-build-an-mcp-server/)
+- [How Much Code Is AI-Written? 78% of 799 Voters Say Over Half](https://markodenic.com/how-much-code-is-ai-written/)
+- [CSS box-sizing: content-box vs border-box](https://markodenic.com/css-box-sizing/)
+- [CSS :nth-child&lpar;&rpar;, :first-child and :last-child Explained](https://markodenic.com/css-nth-child/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Latest HTML snippets
