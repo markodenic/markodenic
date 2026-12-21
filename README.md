@@ -78,10 +78,10 @@ I'm a Web Developer, helping others become one too.
 
 ### Latest Github activities
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#17](https://github.com/markodenic/markodenic/issues/17#issuecomment-6919684953) in [markodenic/markodenic](https://github.com/markodenic/markodenic)
-2. 🔒 Closed issue [#17](https://github.com/markodenic/markodenic/issues/17) in [markodenic/markodenic](https://github.com/markodenic/markodenic)
-3. 💪 Opened PR [#82](https://github.com/webmachinelearning/awesome-webmcp/pull/82) in [webmachinelearning/awesome-webmcp](https://github.com/webmachinelearning/awesome-webmcp)
-4. 💪 Opened PR [#2054](https://github.com/Blazemeter/taurus/pull/2054) in [Blazemeter/taurus](https://github.com/Blazemeter/taurus)
-5. 💪 Opened PR [#2319](https://github.com/syntaxfm/website/pull/2319) in [syntaxfm/website](https://github.com/syntaxfm/website)
+1. ❌ Closed PR [#820](https://github.com/markodenic/web-development-resources/pull/820) in [markodenic/web-development-resources](https://github.com/markodenic/web-development-resources)
+2. ❌ Closed PR [#808](https://github.com/markodenic/web-development-resources/pull/808) in [markodenic/web-development-resources](https://github.com/markodenic/web-development-resources)
+3. ❌ Closed PR [#832](https://github.com/markodenic/web-development-resources/pull/832) in [markodenic/web-development-resources](https://github.com/markodenic/web-development-resources)
+4. ❌ Closed PR [#801](https://github.com/markodenic/web-development-resources/pull/801) in [markodenic/web-development-resources](https://github.com/markodenic/web-development-resources)
+5. ❌ Closed PR [#806](https://github.com/markodenic/web-development-resources/pull/806) in [markodenic/web-development-resources](https://github.com/markodenic/web-development-resources)
 <!--END_SECTION:activity-->
 
