@@ -28,11 +28,11 @@ I'm a Web Developer, helping others become one too.
 
 ### Latest Posts
 <!-- BLOG-POST-LIST:START -->
-- [How to Style Checkboxes and Radio Buttons with CSS](https://markodenic.com/css-checkbox-radio/)
-- [How to Build an MCP Server in TypeScript: Tools, Transports, and Auth](https://markodenic.com/how-to-build-an-mcp-server/)
-- [How Much Code Is AI-Written? 78% of 799 Voters Say Over Half](https://markodenic.com/how-much-code-is-ai-written/)
-- [CSS box-sizing: content-box vs border-box](https://markodenic.com/css-box-sizing/)
-- [CSS :nth-child&lpar;&rpar;, :first-child and :last-child Explained](https://markodenic.com/css-nth-child/)
+- [What Is Syntactic Sugar? &lpar;JavaScript Examples&rpar;](https://markodenic.com/syntactic-sugar/)
+- [for…of vs for…in vs forEach in JavaScript](https://markodenic.com/for-of-vs-for-in-vs-foreach/)
+- [Web Development Tools: CSS Generators, Converters and More](https://markodenic.com/web-development-tools/)
+- [HTML5 Boilerplate: A Basic HTML Starter Template](https://markodenic.com/html-boilerplate/)
+- [camelCase vs PascalCase vs snake_case vs kebab-case](https://markodenic.com/naming-conventions/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Latest HTML snippets
